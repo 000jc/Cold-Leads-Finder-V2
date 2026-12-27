@@ -1,6 +1,6 @@
 export default function Header() {
     return (
-        <header className="bg-linear-to-b from-[#ffcff0] to-[#f7bee6] p-1.5 ">
+        <header className="bg-linear-to-b from-[#ffcff0] to-[#f7bee6] p-1.5 shadow-md">
             <div className="flex justify-between items-center">
                 <div>
                     <h1 className="font-[MomoTrustDisplayRegular] text-white text-[1.8rem] scale-y-120">COLD LEADS FINDER</h1>
