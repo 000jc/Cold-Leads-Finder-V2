@@ -7,8 +7,8 @@ export default function Header() {
                 </div>
                 <div className="text-[1rem] font-[AlanSansLight] space-x-2 flex items-center">
                     <button className="text-white text-[2rem]">▾</button>
-                    <input type="text" placeholder="niche" className="focus:outline-none text-black placeholder:text-slate-400 bg-white rounded-[10px] p-1 w-70"/>
-                    <input type="text" placeholder="location" className="focus:outline-none text-black placeholder:text-slate-400 bg-white rounded-[10px] p-1"/>
+                    <input type="text" placeholder="niche" className="focus:outline-none text-black placeholder:text-slate-400 bg-white rounded-[10px] p-1 w-70 border-zinc-300 border-1"/>
+                    <input type="text" placeholder="location" className="focus:outline-none text-black placeholder:text-slate-400 bg-white rounded-[10px] p-1 border-zinc-300 border-1"/>
                     <button className="text-white text-[1.5rem]">🔍︎</button>
                 </div>
             </div>
