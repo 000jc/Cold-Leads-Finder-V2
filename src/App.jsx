@@ -5,7 +5,7 @@ import Footer from './Footer.jsx'
 
 function App() {
   return (
-    <div className="bg-slate-50 min-h-screen flex flex-col">
+    <div className="bg-zinc-100 min-h-screen flex flex-col">
       <Header/>
       <Body/>
       <Footer/>

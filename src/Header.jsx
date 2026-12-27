@@ -1,15 +1,15 @@
 export default function Header() {
     return (
-        <header className="bg-pink-50">
-            <div className="flex justify-between">
+        <header className="bg-linear-to-b from-[#ffcff0] to-[#f7bee6] p-1.5 ">
+            <div className="flex justify-between items-center">
                 <div>
-                    <h1>Cold Leads Finder</h1>
+                    <h1 className="font-[MomoTrustDisplayRegular] text-white text-[1.8rem] scale-y-120">COLD LEADS FINDER</h1>
                 </div>
-                <div>
-                    <button>▾</button>
-                    <input type="text" placeholder="Niche"/>
-                    <input type="text" placeholder="Location"/>
-                    <button>⌕</button>
+                <div className="text-[1rem] font-[AlanSansLight] space-x-2 flex items-center">
+                    <button className="text-white text-[2rem]">▾</button>
+                    <input type="text" placeholder="niche" className="focus:outline-none text-black placeholder:text-slate-400 bg-white rounded-[10px] p-1 w-70"/>
+                    <input type="text" placeholder="location" className="focus:outline-none text-black placeholder:text-slate-400 bg-white rounded-[10px] p-1"/>
+                    <button className="text-white text-[1.5rem]">🔍︎</button>
                 </div>
             </div>
         </header>

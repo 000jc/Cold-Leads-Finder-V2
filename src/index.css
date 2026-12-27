@@ -1,1 +1,11 @@
 @import "tailwindcss";
+
+@font-face {
+    font-family: MomoTrustDisplayRegular;
+    src: url(./assets/fonts/MomoTrustDisplay-Regular.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: AlanSansLight;
+    src: url(./assets/fonts/AlanSans-Light.ttf) format("truetype");
+}
