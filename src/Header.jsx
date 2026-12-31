@@ -15,7 +15,6 @@ export default function Header({
                     <h1 className="font-[MomoTrustDisplayRegular] text-white text-[1.8rem] scale-y-120 cursor-default">COLD LEADS FINDER</h1>
                 </div>
                 <div className="text-[1rem] font-[AlanSansLight] space-x-2 flex items-center">
-                    <button className="text-white text-[2rem]">▾</button>
                     <input 
                         type="text" 
                         placeholder="niche" 
