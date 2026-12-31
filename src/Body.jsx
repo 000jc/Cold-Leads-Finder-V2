@@ -7,9 +7,13 @@ export default function Body({
         <div className="flex justify-center p-4 gap-4 flex-1 font-[AlanSansLight]">
             <div className="flex flex-col flex-1 bg-white rounded-[10px] border-zinc-300 border-1">
                 <h2 className="bg-[#fff5fc] rounded-t-[10px] text-center font-bold text-pink-300">What is the Cold Leads Finder?</h2>
-                <p className="p-2">Find prospects</p>
+                <p className="p-2">Find prospects easily using the Cold Leads Finder! Enter a business niche/category and your target location to reveal company leads and contact details. </p>
+                <p className="p-2">No more spending hours on manual prospecting.</p>
+
                 <h2 className="bg-[#fff5fc] text-center font-bold text-pink-300">How to use the Cold Leads Finder?</h2>
-                <p className="p-2">Steps...</p>
+                <p className="p-2">1. Enter a business category/niche into the first search field (e.g., plumbers, marketing, agencies, cafes).</p>
+                <p className="p-2">2. Set your target location into the second search field. Search by city, state, city and state, or country.</p>
+                <p className="p-2">3. Click the search button and browse your leads in the search results panel.</p>
             </div>
 
             <div className="flex flex-col flex-3 bg-white rounded-[10px] border-zinc-300 border-1">
